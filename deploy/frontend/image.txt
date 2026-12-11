@@ -1,1 +1,1 @@
-ghcr.io/assemblyuz/frontend:bbc238625befbc84b2371bbc4f22c53ccefddd5d
+ghcr.io/assemblyuz/frontend:086f5d870754237fe47e1748dd6968923cdaeaa0
